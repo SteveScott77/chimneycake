@@ -102,18 +102,20 @@ const LOCATIONS = [
   { name: 'Akvárium', img: '/assets/loc-akvarium.png', addr: '1051 Budapest, Erzsébet tér 12.', hours: LOC_HOURS, lat: 47.498675, lng: 19.054162, cid: '18311191613973595767', mapUrl: 'https://www.google.com/maps?cid=18311191613973595767' },
   { name: 'Madách tér', img: '/assets/loc-madach.png', addr: '1075 Budapest, Károly krt. 13-15.', hours: LOC_HOURS, lat: 47.496951, lng: 19.057115, cid: '16663013220313701957', mapUrl: 'https://www.google.com/maps?cid=16663013220313701957' },
   { name: 'Bazilika', img: '/assets/loc-bazilika.jpg', addr: '1051 Budapest, Szent István tér 2.', hours: LOC_HOURS, lat: 47.500189, lng: 19.05374, cid: '11089372304823282514', mapUrl: 'https://www.google.com/maps?cid=11089372304823282514' },
+  { name: 'Október 6. utca', placeholder: true, addr: '1051 Budapest, Október 6. utca 19.', hours: LOC_HOURS, lat: 47.501755, lng: 19.050896, query: 'Chimney Cake Shop, Október 6. utca 19, Budapest', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Chimney%20Cake%20Shop%20Okt%C3%B3ber%206.%20utca%2019%2C%20Budapest' },
 ]
 
-// Custom map pin (teardrop). Colours come from CSS so the active pin can differ.
+// Custom map pin — black teardrop with the round company logo inside.
 const PIN_SVG =
-  '<svg viewBox="0 0 24 32" width="30" height="40"><path d="M12 0C5.4 0 0 5.4 0 12c0 8.4 12 20 12 20s12-11.6 12-20C24 5.4 18.6 0 12 0z"/><circle cx="12" cy="12" r="4.5"/></svg>'
+  '<svg class="loc-pin-drop" viewBox="0 0 40 52" width="40" height="52"><path d="M20 0C9 0 0 9 0 20c0 13.5 20 32 20 32s20-18.5 20-32C40 9 31 0 20 0z"/></svg>' +
+  '<img class="loc-pin-logo" src="/assets/logo-emblema.png" alt="">'
 const makePin = (active) =>
   L.divIcon({
     className: `loc-pin${active ? ' active' : ''}`,
     html: PIN_SVG,
-    iconSize: [30, 40],
-    iconAnchor: [15, 40],
-    popupAnchor: [0, -36],
+    iconSize: [40, 52],
+    iconAnchor: [20, 52],
+    popupAnchor: [0, -48],
   })
 const LOC_BOUNDS = LOCATIONS.map((l) => [l.lat, l.lng])
 
@@ -223,7 +225,7 @@ function Header() {
             <a href="/#story">Our Story</a>
             <a href="/#gallery">Gallery</a>
             <Link to="/franchise">Franchise</Link>
-            <a href="mailto:info@kurtoskalacs.hu">Contact us</a>
+            <a href="/#contact">Contact us</a>
           </div>
           <a className="btn-3d sm" href="/#locations">Locations</a>
           <button
@@ -244,7 +246,7 @@ function Header() {
           <a href="/#story" onClick={closeMenu}>Our Story</a>
           <a href="/#gallery" onClick={closeMenu}>Gallery</a>
           <Link to="/franchise" onClick={closeMenu}>Franchise</Link>
-          <a href="mailto:info@kurtoskalacs.hu" onClick={closeMenu}>Contact us</a>
+          <a href="/#contact" onClick={closeMenu}>Contact us</a>
         </div>
       </div>
     </header>
@@ -1233,9 +1235,9 @@ function Footer() {
           <a href="/#gallery">Gallery</a>
           <Link to="/franchise">Franchise</Link>
           <a href="/#locations">Locations</a>
-          <a href="mailto:info@kurtoskalacs.hu">Contact us</a>
+          <a href="/#contact">Contact us</a>
         </div>
-        <div className="footer-col">
+        <div className="footer-col" id="contact">
           <h5>Contact</h5>
           <p>Magyarország</p>
           <p>Budapest</p>

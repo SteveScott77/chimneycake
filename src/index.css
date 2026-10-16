@@ -1205,25 +1205,39 @@ button {
   font-family: 'Rubik', system-ui, sans-serif;
 }
 
-/* Custom pin — green normally, white/enlarged when its shop is selected. */
-.loc-pin svg path {
-  fill: var(--green);
-  stroke: #fff;
-  stroke-width: 1;
-}
-.loc-pin svg circle {
-  fill: #fff;
-}
-.loc-pin.active svg {
-  transform: scale(1.35);
+/* Custom pin — black teardrop with the round logo; enlarges when selected. */
+.loc-pin {
+  position: relative;
   transform-origin: bottom center;
-  filter: drop-shadow(0 3px 5px rgba(0, 0, 0, 0.55));
+  transition: transform 0.18s ease;
 }
-.loc-pin.active svg path {
-  fill: #fff;
+.loc-pin-drop {
+  display: block;
 }
-.loc-pin.active svg circle {
-  fill: var(--green);
+.loc-pin-drop path {
+  fill: #000;
+  stroke: #fff;
+  stroke-width: 1.5;
+}
+.loc-pin-logo {
+  position: absolute;
+  top: 5px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  object-fit: cover;
+  pointer-events: none;
+}
+.loc-pin.active {
+  transform: scale(1.3);
+  filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.6));
+  z-index: 1000 !important;
+}
+.loc-pin.active .loc-pin-drop path {
+  stroke: var(--green);
+  stroke-width: 2;
 }
 
 .leaflet-popup-content-wrapper,
@@ -1545,6 +1559,10 @@ button {
   height: 146px;
   border-radius: 50%;
   object-fit: cover;
+}
+
+#contact {
+  scroll-margin-top: 96px;
 }
 
 .footer-col h5 {
@@ -2056,7 +2074,10 @@ button {
 /* Trailing space so the last card can scroll to the centre snap point
    (= half the leftover width beside a card), matching the other cards. */
 .cone-mtrack {
-  padding-right: max(11vw, calc((100vw - 330px) / 2));
+  /* Full-bleed slides: no side padding, so each 100vw card snaps dead-centre
+     with no neighbour peeking at the edges. */
+  padding-left: 0;
+  padding-right: 0;
 }
 .classic-mtrack {
   padding-right: max(14vw, calc((100vw - 300px) / 2));
@@ -2069,16 +2090,17 @@ button {
 
 .cone-mcard {
   flex: none;
-  width: 78vw;
-  max-width: 330px;
+  width: 100vw;
   scroll-snap-align: center;
   display: flex;
   flex-direction: column;
   align-items: center;
+  padding: 0 16px;
 }
 
 .cone-mcard img {
   width: 100%;
+  max-width: 300px;
   height: auto;
 }
 
