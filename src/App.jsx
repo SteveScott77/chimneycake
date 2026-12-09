@@ -92,17 +92,17 @@ const WHY_CARDS = [
 
 const LOC_HOURS = 'Sunday – Thursday: 11:00 – 22:00\nFriday – Saturday: 11:00 – 23:00'
 const LOCATIONS = [
-  { name: 'Váci utca 11/B.', img: '/assets/loc-vaci-11.png', addr: '1052 Budapest, Váci u. 11/B.', hours: LOC_HOURS, lat: 47.49484, lng: 19.051843, cid: '13599539892897907328', mapUrl: 'https://www.google.com/maps?cid=13599539892897907328' },
-  { name: 'Váci utca 23.', img: '/assets/loc-vaci-23.png', addr: '1052 Budapest, Váci u. 23.', hours: LOC_HOURS, lat: 47.493713, lng: 19.052512, query: 'Chimney Cake Shop, Váci u. 23, Budapest', mapUrl: 'https://share.google/VGsKJv7uaZEDIXWHU' },
-  { name: 'Zrínyi utca', img: '/assets/loc-zrinyi.jpg', addr: '1051 Budapest, Zrínyi u. 14.', hours: LOC_HOURS, lat: 47.5005332, lng: 19.0506973, cid: '145345763919310174', mapUrl: 'https://www.google.com/maps/place/CHIMNEY+CAKE+SHOP/@47.5005332,19.0506973,17z/data=!3m1!4b1!4m6!3m5!1s0x4741dd003e48829f:0x2045f33c404ad5e!8m2!3d47.5005332!4d19.0506973!16s%2Fg%2F11z2mdtyzn' },
-  { name: 'Fashion street', img: '/assets/loc-fashion.png', addr: '1051 Budapest, Deák Ferenc u. 10.', hours: LOC_HOURS, lat: 47.496542, lng: 19.051615, cid: '16718429277565892994', mapUrl: 'https://www.google.com/maps?cid=16718429277565892994' },
-  { name: 'Deák tér', img: '/assets/loc-deak.png', addr: '1052 Budapest, Deák Ferenc tér 3.', hours: LOC_HOURS, lat: 47.496873, lng: 19.053994, cid: '15644560448914780515', mapUrl: 'https://www.google.com/maps?cid=15644560448914780515' },
-  { name: 'Sas utca', placeholder: true, addr: '1051 Budapest, Sas u. 10.', hours: LOC_HOURS, lat: 47.500776, lng: 19.051817, cid: '11826260180090323375', mapUrl: 'https://www.google.com/maps?cid=11826260180090323375' },
-  { name: 'Kígyó utca', img: '/assets/loc-kigyo.jpg', addr: '1052 Budapest, Kígyó u. 2.', hours: LOC_HOURS, lat: 47.4930185, lng: 19.0533128, cid: '3128396529710505300', mapUrl: 'https://www.google.com/maps/place/Budapest,+K%C3%ADgy%C3%B3+u.+2,+1052/@47.4930185,19.0533128,17z/data=!3m1!4b1!4m6!3m5!1s0x4741dc46b0a09dbd:0x2b6a4c119df59d54!8m2!3d47.4930185!4d19.0533128!16s%2Fg%2F11w83vp_xv' },
-  { name: 'Akvárium', img: '/assets/loc-akvarium.png', addr: '1051 Budapest, Erzsébet tér 12.', hours: LOC_HOURS, lat: 47.498675, lng: 19.054162, cid: '18311191613973595767', mapUrl: 'https://www.google.com/maps?cid=18311191613973595767' },
-  { name: 'Madách tér', img: '/assets/loc-madach.png', addr: '1075 Budapest, Károly krt. 13-15.', hours: LOC_HOURS, lat: 47.496951, lng: 19.057115, cid: '16663013220313701957', mapUrl: 'https://www.google.com/maps?cid=16663013220313701957' },
-  { name: 'Bazilika', img: '/assets/loc-bazilika.jpg', addr: '1051 Budapest, Szent István tér 2.', hours: LOC_HOURS, lat: 47.500189, lng: 19.05374, cid: '11089372304823282514', mapUrl: 'https://www.google.com/maps?cid=11089372304823282514' },
-  { name: 'Október 6. utca', placeholder: true, addr: '1051 Budapest, Október 6. utca 19.', hours: LOC_HOURS, lat: 47.501755, lng: 19.050896, query: 'Chimney Cake Shop, Október 6. utca 19, Budapest', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Chimney%20Cake%20Shop%20Okt%C3%B3ber%206.%20utca%2019%2C%20Budapest' },
+  { name: 'Váci utca 11/B.', img: '/assets/locations/chimneycake-shop-vaci-utca-11b.jpg', addr: '1052 Budapest, Váci u. 11/B.', hours: LOC_HOURS, lat: 47.49484, lng: 19.051843, cid: '13599539892897907328', mapUrl: 'https://www.google.com/maps?cid=13599539892897907328' },
+  { name: 'Váci utca 23.', img: '/assets/locations/chimneycake-shop-vaci-utca-23.jpg', addr: '1052 Budapest, Váci u. 23.', hours: LOC_HOURS, lat: 47.493713, lng: 19.052512, query: 'Chimney Cake Shop, Váci u. 23, Budapest', mapUrl: 'https://share.google/VGsKJv7uaZEDIXWHU' },
+  { name: 'Zrínyi utca', img: '/assets/locations/chimneycake-shop-zrinyi-utca.jpg', pos: '35% 50%', addr: '1051 Budapest, Zrínyi u. 14.', hours: LOC_HOURS, lat: 47.5005332, lng: 19.0506973, cid: '145345763919310174', mapUrl: 'https://www.google.com/maps/place/CHIMNEY+CAKE+SHOP/@47.5005332,19.0506973,17z/data=!3m1!4b1!4m6!3m5!1s0x4741dd003e48829f:0x2045f33c404ad5e!8m2!3d47.5005332!4d19.0506973!16s%2Fg%2F11z2mdtyzn' },
+  { name: 'Fashion street', img: '/assets/locations/chimneycake-shop-fashion-street.jpg', addr: '1051 Budapest, Deák Ferenc u. 10.', hours: LOC_HOURS, lat: 47.496542, lng: 19.051615, cid: '16718429277565892994', mapUrl: 'https://www.google.com/maps?cid=16718429277565892994' },
+  { name: 'Deák tér', img: '/assets/locations/chimneycake-shop-deak-ter.jpg', addr: '1052 Budapest, Deák Ferenc tér 3.', hours: LOC_HOURS, lat: 47.496873, lng: 19.053994, cid: '15644560448914780515', mapUrl: 'https://www.google.com/maps?cid=15644560448914780515' },
+  { name: 'Sas utca', img: '/assets/locations/chimneycake-shop-sas-utca.jpg', addr: '1051 Budapest, Sas u. 10.', hours: LOC_HOURS, lat: 47.500776, lng: 19.051817, cid: '11826260180090323375', mapUrl: 'https://www.google.com/maps?cid=11826260180090323375' },
+  { name: 'Kígyó utca', img: '/assets/locations/chimneycake-shop-kigyo-utca.jpg', addr: '1052 Budapest, Kígyó u. 2.', hours: LOC_HOURS, lat: 47.4930185, lng: 19.0533128, cid: '3128396529710505300', mapUrl: 'https://www.google.com/maps/place/Budapest,+K%C3%ADgy%C3%B3+u.+2,+1052/@47.4930185,19.0533128,17z/data=!3m1!4b1!4m6!3m5!1s0x4741dc46b0a09dbd:0x2b6a4c119df59d54!8m2!3d47.4930185!4d19.0533128!16s%2Fg%2F11w83vp_xv' },
+  { name: 'Akvárium', img: '/assets/locations/chimneycake-shop-akvarium.jpg', addr: '1051 Budapest, Erzsébet tér 12.', hours: LOC_HOURS, lat: 47.498675, lng: 19.054162, cid: '18311191613973595767', mapUrl: 'https://www.google.com/maps?cid=18311191613973595767' },
+  { name: 'Madách tér', img: '/assets/locations/chimneycake-shop-madach-ter.jpg', addr: '1075 Budapest, Károly krt. 13-15.', hours: LOC_HOURS, lat: 47.496951, lng: 19.057115, cid: '16663013220313701957', mapUrl: 'https://www.google.com/maps?cid=16663013220313701957' },
+  { name: 'Bazilika', img: '/assets/locations/chimneycake-shop-bazilika.jpg', pos: '65% 50%', addr: '1051 Budapest, Szent István tér 2.', hours: LOC_HOURS, lat: 47.500189, lng: 19.05374, cid: '11089372304823282514', mapUrl: 'https://www.google.com/maps?cid=11089372304823282514' },
+  { name: 'Október 6. utca', img: '/assets/locations/chimneycake-shop-oktober-6-utca.jpg', addr: '1051 Budapest, Október 6. utca 19.', hours: LOC_HOURS, lat: 47.501755, lng: 19.050896, query: 'Chimney Cake Shop, Október 6. utca 19, Budapest', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Chimney%20Cake%20Shop%20Okt%C3%B3ber%206.%20utca%2019%2C%20Budapest' },
 ]
 
 // Custom map pin — black teardrop with the round company logo inside.
@@ -598,7 +598,8 @@ function ClassicExperience() {
 
   const slide = (dir) => {
     const el = mtrackRef.current
-    if (el) el.scrollBy({ left: dir * el.clientWidth * 0.8, behavior: 'smooth' })
+    // One step = one card + its gap = exactly one viewport width (see CSS).
+    if (el) el.scrollBy({ left: dir * el.clientWidth, behavior: 'smooth' })
   }
 
   if (isMobile) {
@@ -837,7 +838,7 @@ function Locations() {
                 {l.placeholder ? (
                   <div className="loc-ph"><img src="/assets/logo-emblema.png" alt="" loading="lazy" /></div>
                 ) : (
-                  <img src={l.img} alt={l.name} loading="lazy" />
+                  <img src={l.img} alt={l.name} loading="lazy" style={l.pos && { objectPosition: l.pos }} />
                 )}
                 <div className="loc-bar">
                   <div className="loc-bar-head">
@@ -1241,7 +1242,7 @@ function Footer() {
           <h5>Contact</h5>
           <p>Magyarország</p>
           <p>Budapest</p>
-          <p>Váci utca 23.</p>
+          <p>Váci utca 11/B.</p>
           <a href="mailto:info@kurtoskalacs.hu">info@kurtoskalacs.hu</a>
         </div>
       </div>

@@ -2079,8 +2079,13 @@ button {
   padding-left: 0;
   padding-right: 0;
 }
+/* Each card is centred by equal side padding, and the gap is wider than that
+   side space, so the neighbouring cards always sit fully off-screen. */
 .classic-mtrack {
-  padding-right: max(14vw, calc((100vw - 300px) / 2));
+  --cw: min(72vw, 300px);
+  gap: calc(100vw - var(--cw));
+  padding-left: calc((100vw - var(--cw)) / 2);
+  padding-right: calc((100vw - var(--cw)) / 2);
 }
 
 .cone-mtrack::-webkit-scrollbar,
@@ -2114,8 +2119,7 @@ button {
 
 .classic-mtrack > div {
   flex: none;
-  width: 72vw;
-  max-width: 300px;
+  width: var(--cw);
   scroll-snap-align: center;
 }
 
@@ -2140,10 +2144,12 @@ button {
   .header .container {
     height: 72px;
   }
+  /* 88px in the 72px header: centred it would poke 8px above the screen top,
+     so shift it down 14px — fully visible with a 6px top margin. */
   .logo-emblem {
-    width: 96px;
-    height: 96px;
-    transform: translateY(6px);
+    width: 88px;
+    height: 88px;
+    transform: translateY(14px);
   }
   .header.scrolled .logo-emblem {
     width: 52px;
@@ -2245,9 +2251,6 @@ button {
   }
   .classic .carousel-nav {
     justify-content: center;
-    width: 72vw;
-    max-width: 300px;
-    margin-left: 16px;
     margin-top: 16px;
   }
 
